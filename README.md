@@ -337,7 +337,6 @@ LLM configuration (API base URL, API key, model name) is centralized in the proj
 │   ├── routes/
 │   │   ├── doc.py             # search, filters, detail
 │   │   └── ai.py              # summarization and RAG chat
-│   ├── services/              # embedding, chunking, Milvus helpers
 │   └── utils.py               # unified response helpers
 ├── scripts/
 │   ├── import_pg.py           # import corpus into PostgreSQL
