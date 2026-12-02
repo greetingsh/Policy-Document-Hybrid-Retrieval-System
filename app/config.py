@@ -21,7 +21,7 @@ class Config:
 
     # LLM 大模型配置
     LLM_BASE_URL = "https://api.deepseek.com/v1"
-    LLM_API_KEY = "sk-3c86a16be7bd4598890741a4d60e54ba"
+    LLM_API_KEY = "sk-**********************a"
     LLM_MODEL = "deepseek-chat"
 
 
